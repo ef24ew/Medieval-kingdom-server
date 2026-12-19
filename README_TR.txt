@@ -1,0 +1,1 @@
+Medieval Kingdoms sunucu teşhis sürümü. GitHub deposundaki server.js ve package.json dosyalarını bu pakettekilerle değiştirin. Render otomatik deploy ettikten sonra Logs sayfasında [WS UPGRADE REQUEST] ve [WS CONNECTED] kayıtlarını kontrol edin.
