@@ -1,0 +1,12 @@
+{
+  "name": "medieval-kingdoms-online-server",
+  "version": "1.1.1",
+  "private": true,
+  "description": "WebSocket lobby and ready-state server with diagnostic logging",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "ws": "^8.18.0"
+  }
+}
